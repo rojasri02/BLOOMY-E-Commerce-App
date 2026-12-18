@@ -176,42 +176,34 @@ The design uses soft backgrounds, rounded UI elements, product cards, consistent
 ## 📸 Application Screenshots
 
 ### 1. Splash Screen
-
-
+![Splash Screen](screenshots/splash.png)
 
 ### 2. Home Screen
-
-
+![Home Screen](screenshots/home.png)
 
 ### 3. Categories Screen
-
-
+![Categories Screen](screenshots/categories.png)
 
 ### 4. Product Details Screen
-
-
+![Product Details](screenshots/product_details.png)
 
 ### 5. Search Screen
-
-
+![Search Screen](screenshots/search.png)
 
 ### 6. Wishlist Screen
-
-
+![Wishlist Screen](screenshots/wishlist.png)
 
 ### 7. Shopping Cart Screen
-
-
+![Shopping Cart](screenshots/cart.png)
 
 ### 8. Checkout Screen
-
-
+![Checkout Screen](screenshots/checkout.png)
 
 ### 9. Profile Screen
-
-
+![Profile Screen](screenshots/profile.png)
 
 ### 10. Dark Mode Screen
+![Dark Mode](screenshots/dark_mode.png)
 
 
 
