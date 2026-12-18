@@ -1,6 +1,10 @@
 # BLOOMY – Flutter E-Commerce Shopping App
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Flutter-3.50.2-blue?logo=flutter](https://img.shields.io/badge/Flutter-3.50.2-blue?logo=flutter)" />   \<img src="[https://img.shields.io/badge/Language-Dart-blue?logo=dart](https://img.shields.io/badge/Language-Dart-blue?logo=dart)" />   \<img src="[https://img.shields.io/badge/Platform-Android-green?logo=android](https://img.shields.io/badge/Platform-Android-green?logo=android)" />   \<img src="[https://img.shields.io/badge/API-DummyJSON-orange](https://img.shields.io/badge/API-DummyJSON-orange)" />   \<img src="[https://img.shields.io/badge/Status-Developed-success](https://img.shields.io/badge/Status-Developed-success)" /> \</p>
+![Flutter](https://img.shields.io/badge/Flutter-3.50.2-blue?logo=flutter)
+![Dart](https://img.shields.io/badge/Language-Dart-blue?logo=dart)
+![Android](https://img.shields.io/badge/Platform-Android-green?logo=android)
+![DummyJSON](https://img.shields.io/badge/API-DummyJSON-orange)
+![Status](https://img.shields.io/badge/Status-Developed-success)
 
 ## 📌 Project Overview
 
