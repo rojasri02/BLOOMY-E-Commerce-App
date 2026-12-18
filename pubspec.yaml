@@ -1,0 +1,33 @@
+
+name: ecommerce
+description: "BLOOMY - Cute & Aesthetic Shopping App"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.14.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  http: ^1.6.0
+  provider: ^6.1.5
+  shared_preferences: ^2.5.3
+  google_fonts: ^6.3.2
+  cached_network_image: ^3.4.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/illustrations/
+    - assets/icons/
